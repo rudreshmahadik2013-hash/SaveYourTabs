@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "version": "1.1",
+  "name": "Save Tab",
+  "action": {
+    "default_popup": "project.html",
+    "default_icon":"SaveYourTabLogo.png"
+  },
+  "permissions":[
+    "storage","tabs","unlimitedStorage"
+  ]
+}
